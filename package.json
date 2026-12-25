@@ -22,7 +22,8 @@
     "postcss-selector-parser": "7.1.8",
     "follow-redirects": "1.16.2",
     "source-map-js": "1.2.2",
-    "cross-spawn": "7.1.1"
+    "cross-spawn": "7.1.1",
+    "domutils": "4.1.0"
   },
   "scripts": {
     "lint": "eslint **/{aura,lwc}/**/*.js",
